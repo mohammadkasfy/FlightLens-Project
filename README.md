@@ -282,7 +282,6 @@ Through this project, we learned how to work with large and messy datasets, perf
 
 We also used Parquet files, database indexing and vectorized operations to improve data processing efficiency.
 
-## 12. Project Members
+## 12. Errors and bugs
 
-- Member 1: [Name]
-- Member 2: [Name]
+We tried to upload the "token.json" and "credentials.json" files to github, but its giving an error, saying that its not safe. So we are unable to provide these 2 files regarding the notifications part.
