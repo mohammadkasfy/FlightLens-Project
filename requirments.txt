@@ -1,0 +1,7 @@
+pandas
+matplotlib
+streamlit
+pyarrow
+psycopg2-binary
+python-dotenv
+apscheduler>=3.10,<4
