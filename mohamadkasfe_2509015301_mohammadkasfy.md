@@ -1,7 +1,7 @@
 # Individual Contribution – FlightLens
 
 **Course:** Advanced Programming with Python  
-**Name:** [Your Name]  
+**Name:** Mohamad Kasfe 
 **Project:** FlightLens
 
 ## My Contribution
